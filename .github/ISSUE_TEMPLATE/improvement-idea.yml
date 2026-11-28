@@ -1,0 +1,10 @@
+name: Improvement idea
+description: Suggest a change or addition to the website.
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change or add?
+      description: Tell us about your idea and how it would help you use the site.
+    validations:
+      required: true

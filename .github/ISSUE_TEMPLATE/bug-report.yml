@@ -1,0 +1,20 @@
+name: Bug report or content correction
+description: Report something that is broken, incorrect, or missing on the website.
+body:
+  - type: input
+    id: page-url
+    attributes:
+      label: Page URL
+      description: Link to the affected page.
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is broken, incorrect, or missing?
+      description: For a bug, tell us what happened and what you expected. For a content correction, point out the affected text or section and share the correct information or a source if you have one.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction-steps
+    attributes:
+      label: Steps to reproduce
+      description: If you can reproduce the bug, tell us how. Add a screenshot if it helps.
